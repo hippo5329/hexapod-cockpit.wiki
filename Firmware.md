@@ -363,4 +363,4 @@ hips at (±56.5, ±31.5) mm and (0, ±43.4) mm; corner legs pointing out at 45°
 
 ---
 
-[[Home|Home]] · [[Hardware: miniHexa|Hardware-miniHexa]] · [[Architecture|Architecture]] · [[Simulation|Simulation]] · [[Camera and vision|Camera]] · [[Web UI: Hexapod tab|Web-UI-Hexapod-Tab]]
+[[Home|Home]] · [[Hardware: miniHexa|Hardware-miniHexa]] · [[Architecture|Architecture]] · [[Simulation|Simulation]] · [[LiDAR, SLAM, Nav2 and exploration|Navigation]] · [[Camera and vision|Camera]] · [[Web UI: Hexapod tab|Web-UI-Hexapod-Tab]]

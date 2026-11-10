@@ -26,4 +26,4 @@ in cockpit's `index.html`: it adds two `<script>` lines before `app-core.js`.
 
 ---
 
-[[Home|Home]] · [[Hardware: miniHexa|Hardware-miniHexa]] · [[Architecture|Architecture]] · [[Firmware|Firmware]] · [[Simulation|Simulation]] · [[Camera and vision|Camera]]
+[[Home|Home]] · [[Hardware: miniHexa|Hardware-miniHexa]] · [[Architecture|Architecture]] · [[Firmware|Firmware]] · [[Simulation|Simulation]] · [[LiDAR, SLAM, Nav2 and exploration|Navigation]] · [[Camera and vision|Camera]]

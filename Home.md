@@ -20,6 +20,11 @@ What runs today:
   gyro's yaw rate into `/odom` and the `odom` → `base_footprint` TF, so RViz shows the robot walking across the
   floor. Run it with `ros2 launch hexapod_bringup view_robot.launch.py`
   beside a micro-ROS agent.
+- **LiDAR, SLAM, Nav2 and exploration** ([`docs/navigation.md`](Navigation)): an LD19 forwarded over Wi-Fi
+  by the camera board, and linorobot2-cockpit's slam_toolbox, Nav2 (MPPI Omni) and explore_lite with this robot's
+  config. On the robot it has explored about 135 m² in 33 min and walked home within a few centimetres.
+- **Camera and vision** ([`docs/camera.md`](Camera)): the camera board's stream, a ROS bridge, object
+  detection and monocular depth, and a survey of the objects seen while exploring.
 - **Simulator node** (`ros/hexapod_sim`): the host simulator in place of the firmware, with ground truth and
   the simulated IMU and ultrasonic in a walled room. Run it with `ros2 launch hexapod_sim sim.launch.py`: no
   board needed.
@@ -43,9 +48,10 @@ Apache-2.0, see [`LICENSE`](https://github.com/hippo5329/hexapod-cockpit/blob/ma
 - [[Architecture|Architecture]]
 - [[Firmware|Firmware]]
 - [[Simulation|Simulation]]
+- [[LiDAR, SLAM, Nav2 and exploration|Navigation]]
 - [[Camera and vision|Camera]]
 - [[Web UI: Hexapod tab|Web-UI-Hexapod-Tab]]
 
 ---
 
-[[Hardware: miniHexa|Hardware-miniHexa]] · [[Architecture|Architecture]] · [[Firmware|Firmware]] · [[Simulation|Simulation]] · [[Camera and vision|Camera]] · [[Web UI: Hexapod tab|Web-UI-Hexapod-Tab]]
+[[Hardware: miniHexa|Hardware-miniHexa]] · [[Architecture|Architecture]] · [[Firmware|Firmware]] · [[Simulation|Simulation]] · [[LiDAR, SLAM, Nav2 and exploration|Navigation]] · [[Camera and vision|Camera]] · [[Web UI: Hexapod tab|Web-UI-Hexapod-Tab]]

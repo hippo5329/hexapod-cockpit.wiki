@@ -4,6 +4,7 @@
 - [[Architecture|Architecture]]
 - [[Firmware|Firmware]]
 - [[Simulation|Simulation]]
+- [[LiDAR, SLAM, Nav2 and exploration|Navigation]]
 - [[Camera and vision|Camera]]
 - [[Web UI: Hexapod tab|Web-UI-Hexapod-Tab]]
 

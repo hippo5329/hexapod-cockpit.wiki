@@ -277,4 +277,4 @@ close to ground truth as `/odom/gait`'s.
 
 ---
 
-[[Home|Home]] · [[Hardware: miniHexa|Hardware-miniHexa]] · [[Architecture|Architecture]] · [[Firmware|Firmware]] · [[Camera and vision|Camera]] · [[Web UI: Hexapod tab|Web-UI-Hexapod-Tab]]
+[[Home|Home]] · [[Hardware: miniHexa|Hardware-miniHexa]] · [[Architecture|Architecture]] · [[Firmware|Firmware]] · [[LiDAR, SLAM, Nav2 and exploration|Navigation]] · [[Camera and vision|Camera]] · [[Web UI: Hexapod tab|Web-UI-Hexapod-Tab]]
